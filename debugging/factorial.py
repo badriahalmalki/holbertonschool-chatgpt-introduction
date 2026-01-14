@@ -7,3 +7,4 @@ def factorial(n):
         result *= n
         n -= 1
     return result
+
